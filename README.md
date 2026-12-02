@@ -50,7 +50,11 @@ The optional coupon experiment also has an executed [Pandas version](additional/
 
 ## Dashboards
 
-The focused [Power BI plan](powerbi/dashboard_plan.md) and [Tableau plan](tableau/dashboard_plan.md) describe manual builds with the existing exports. No workbook has been built or published. Optional retention/cluster/value pages are in the archived full plans under additional/.
+[View Retail Customer 360 on Tableau Public](https://public.tableau.com/app/profile/anastasiia.peganova/viz/RetailCustomer360/Purchaseoverview#1). This link opens Purchase overview. The workbook also includes Households and categories and Hypothetical CRM offer.
+
+The [Tableau build guide](tableau/dashboard_plan.md) explains how to regenerate the workbook locally with [scripts/build_tableau.py](scripts/build_tableau.py). The packaged workbook contains six aggregate extracts and is generated under the Git-ignored `data/` directory.
+
+The [Power BI plan](powerbi/dashboard_plan.md) remains a manual build specification. Optional retention, cluster and value pages are documented in the archived full plans under additional/.
 
 ## Reproduce locally
 
